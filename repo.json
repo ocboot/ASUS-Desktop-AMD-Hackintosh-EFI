@@ -1,0 +1,91 @@
+{
+  "repo": "ASUS-Desktop-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "ASUS Desktop AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS Desktop AMD (10 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "asus"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/ASUS/PRIME A520M-K",
+      "slug": "asus-prime-a520m-k-efi",
+      "title_en": "ASUS PRIME A520M-K",
+      "folder": "ASUS-PRIME-A520M-K",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/PRIME X570-PRO",
+      "slug": "asus-prime-x570-pro-rx6600-efi",
+      "title_en": "ASUS PRIME X570-Pro",
+      "folder": "ASUS-PRIME-X570-Pro",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/PRIME X670E-PRO WIFI",
+      "slug": "asus-prime-x670e-pro-wifi-efi",
+      "title_en": "ASUS PRIME X670E-PRO WIFI",
+      "folder": "ASUS-PRIME-X670E-PRO-WIFI",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/ROG STRIX B450-I GAMING",
+      "slug": "asus-rog-strix-b450-i-efi",
+      "title_en": "ASUS ROG STRIX B450-I GAMING",
+      "folder": "ASUS-ROG-STRIX-B450-I-GAMING",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/ROG STRIX B550-I GAMING",
+      "slug": "asus-rog-strix-b550-i-rx5700xt-efi",
+      "title_en": "ASUS ROG STRIX B550-I GAMING",
+      "folder": "ASUS-ROG-STRIX-B550-I-GAMING",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/ROG STRIX X470-I GAMING",
+      "slug": "asus-rog-strix-x470-i-gaming-efi",
+      "title_en": "ASUS ROG STRIX X470-I GAMING",
+      "folder": "ASUS-ROG-STRIX-X470-I-GAMING",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/ROG STRIX X670E-I GAMING WIFI",
+      "slug": "asus-rog-strix-x670e-i-gaming-wifi-efi",
+      "title_en": "ASUS ROG STRIX X670E-I GAMING WIFI",
+      "folder": "ASUS-ROG-STRIX-X670E-I-GAMING-WIFI",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/TUF GAMING B450M-PRO S",
+      "slug": "asus-tuf-gaming-b450m-pro-s-efi",
+      "title_en": "ASUS TUF GAMING B450M-PRO S",
+      "folder": "ASUS-TUF-GAMING-B450M-PRO-S",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/TUF GAMING B550M",
+      "slug": "asus-tuf-gaming-b550m-plus-efi",
+      "title_en": "ASUS TUF Gaming B550M-Plus",
+      "folder": "ASUS-TUF-Gaming-B550M-Plus",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASUS/TUF GAMING X570-PLUS WIFI",
+      "slug": "asus-tuf-gaming-x570-plus-wifi-efi",
+      "title_en": "ASUS TUF GAMING X570-PLUS WIFI",
+      "folder": "ASUS-TUF-GAMING-X570-PLUS-WIFI",
+      "version": "1.0.8"
+    }
+  ]
+}
