@@ -17,16 +17,16 @@
 
 ## Supported Models
 
-- **ASUS PRIME A520M-K** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-PRIME-A520M-K-EFI.7z) · [Details](https://ocboot.com/asus-prime-a520m-k-efi/)
-- **ASUS PRIME X570-Pro** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-PRIME-X570-Pro-EFI.7z) · [Details](https://ocboot.com/asus-prime-x570-pro-rx6600-efi/)
-- **ASUS PRIME X670E-PRO WIFI** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-PRIME-X670E-PRO-WIFI-EFI.7z) · [Details](https://ocboot.com/asus-prime-x670e-pro-wifi-efi/)
-- **ASUS ROG STRIX B450-I GAMING** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-STRIX-B450-I-GAMING-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-b450-i-efi/)
-- **ASUS ROG STRIX B550-I GAMING** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-STRIX-B550-I-GAMING-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-b550-i-rx5700xt-efi/)
-- **ASUS ROG STRIX X470-I GAMING** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-STRIX-X470-I-GAMING-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-x470-i-gaming-efi/)
-- **ASUS ROG STRIX X670E-I GAMING WIFI** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-STRIX-X670E-I-GAMING-WIFI-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-x670e-i-gaming-wifi-efi/)
-- **ASUS TUF GAMING B450M-PRO S** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-GAMING-B450M-PRO-S-EFI.7z) · [Details](https://ocboot.com/asus-tuf-gaming-b450m-pro-s-efi/)
-- **ASUS TUF Gaming B550M-Plus** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-Gaming-B550M-Plus-EFI.7z) · [Details](https://ocboot.com/asus-tuf-gaming-b550m-plus-efi/)
-- **ASUS TUF GAMING X570-PLUS WIFI** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-GAMING-X570-PLUS-WIFI-EFI.7z) · [Details](https://ocboot.com/asus-tuf-gaming-x570-plus-wifi-efi/)
+- **ASUS PRIME A520M-K** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-PRIME-A520M-K-EFI.7z) · [Details](https://ocboot.com/asus-prime-a520m-k-hackintosh-efi/)
+- **ASUS PRIME X570-Pro** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-PRIME-X570-Pro-EFI.7z) · [Details](https://ocboot.com/asus-prime-x570-pro-rx6600-hackintosh-efi/)
+- **ASUS PRIME X670E-PRO WIFI** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-PRIME-X670E-PRO-WIFI-EFI.7z) · [Details](https://ocboot.com/asus-prime-x670e-pro-wifi-hackintosh-efi/)
+- **ASUS ROG STRIX B450-I GAMING** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-STRIX-B450-I-GAMING-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-b450-i-hackintosh-efi/)
+- **ASUS ROG STRIX B550-I GAMING** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-STRIX-B550-I-GAMING-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-b550-i-rx5700xt-hackintosh-efi/)
+- **ASUS ROG STRIX X470-I GAMING** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-STRIX-X470-I-GAMING-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-x470-i-gaming-hackintosh-efi/)
+- **ASUS ROG STRIX X670E-I GAMING WIFI** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-STRIX-X670E-I-GAMING-WIFI-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-x670e-i-gaming-wifi-hackintosh-efi/)
+- **ASUS TUF GAMING B450M-PRO S** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-GAMING-B450M-PRO-S-EFI.7z) · [Details](https://ocboot.com/asus-tuf-gaming-b450m-pro-s-hackintosh-efi/)
+- **ASUS TUF Gaming B550M-Plus** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-Gaming-B550M-Plus-EFI.7z) · [Details](https://ocboot.com/asus-tuf-gaming-b550m-plus-hackintosh-efi/)
+- **ASUS TUF GAMING X570-PLUS WIFI** — [EFI Download](https://github.com/ocboot/ASUS-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-GAMING-X570-PLUS-WIFI-EFI.7z) · [Details](https://ocboot.com/asus-tuf-gaming-x570-plus-wifi-hackintosh-efi/)
 
 ## Installation Guide
 
